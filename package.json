@@ -1,0 +1,12 @@
+{
+  "name": "airport-autocomplete",
+  "version": "1.0.0",
+  "description": "Быстрый поиск аэропортов по CSV с бинарным индексом",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
